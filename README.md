@@ -1,6 +1,6 @@
 承接定制开发，微信 `tibty_zc`
 
-## 操作演示
+## 功能演示
 
 <table>
   <tr>
@@ -8,17 +8,17 @@
     <th width="50%">Relay · 流程审批</th>
   </tr>
   <tr>
-    <td><a href="projects/lens/README.md"><img src="projects/lens/images/showcase-retail-growth.jpg" alt="零售经营看板，展示每日营收、渠道占比和区域排名"></a></td>
-    <td><a href="projects/relay/README.md"><img src="projects/relay/images/04-condition.png" alt="设备采购流程，预算超过 5000 元时由财务复核"></a></td>
+    <td><a href="projects/lens/README.md"><img src="projects/lens/images/showcase-retail-growth.jpg" alt="查看 Lens 图表设计和看板编排演示"></a></td>
+    <td><a href="projects/relay/README.md"><img src="projects/relay/images/04-condition.png" alt="查看 Relay 表单设计和流程试跑演示"></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="projects/lens/README.md">搭建零售经营看板</a></td>
-    <td align="center"><a href="projects/relay/README.md">配置采购审批流程</a></td>
+    <td align="center"><a href="projects/lens/README.md">配置图表，拖拽排版</a></td>
+    <td align="center"><a href="projects/relay/README.md">设计表单，编排审批</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="projects/lens/analysis.md">按区域做品类排名</a></td>
-    <td align="center"><a href="projects/relay/approval.md">退回、重提与复核</a></td>
+    <td align="center"><a href="projects/lens/analysis.md">分组排名，透视分析</a></td>
+    <td align="center"><a href="projects/relay/approval.md">退回修改，追踪进度</a></td>
   </tr>
 </table>
 
-演示使用模拟数据。两套系统的源码均未公开。
+点击查看操作动图，演示使用模拟数据。
